@@ -1,0 +1,22 @@
+# Secrets — NEVER commit
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ChromaDB local data (will be rebuilt at runtime)
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Local test outputs
+*.json
