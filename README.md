@@ -1,6 +1,5 @@
 ---
 title: Ml Portfolio Rag
-emoji: 🚀
 colorFrom: red
 colorTo: red
 sdk: docker
