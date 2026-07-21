@@ -132,16 +132,16 @@ rag_chain, retriever = build_rag_chain()
 # ═══════════════════════════════════════════════════════════════
 
 with st.sidebar:
-    st.title("🤖 ML Portfolio RAG")
+    st.title(" ML Portfolio RAG")
     st.markdown("""
     A **Retrieval-Augmented Generation** system over my ML project documentation.
     
     Ask me anything about my projects:
     - 🫀 Heart Disease Prediction
-    - 🎙️ Accent Detection (Wav2Vec2)
-    - 📹 Suspicious Activity Detection (CNN-LSTM)
-    - 🔍 Forensics UI (YOLOv8 + ByteTrack)
-    - 🤖 Warehouse RL (Monte Carlo)
+    -  Accent Detection (Wav2Vec2)
+    -  Suspicious Activity Detection (CNN-LSTM)
+    -  Forensics UI (YOLOv8 + ByteTrack)
+    -  Warehouse RL (Monte Carlo)
     """)
     
     st.divider()
@@ -154,7 +154,7 @@ with st.sidebar:
     """)
     
     st.divider()
-    st.markdown("### 🛠️ Tech stack")
+    st.markdown("###  Tech stack")
     st.markdown("""
     - **LLM:** GPT-4o-mini
     - **Embeddings:** all-MiniLM-L6-v2
